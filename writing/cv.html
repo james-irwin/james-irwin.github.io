@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>James Irwin: CV</title>
+<meta name="description" content="CV of James Irwin: technology leadership across AI hardware, semiconductors and public-sector digital services. PhD Computer Science, LLB.">
+<style>
+:root{--bg:#f7f8f9;--ink:#14181c;--soft:#59626b;--rule:#d9dde1;--link:#0b5568;--tbc:#fff3c4}
+@media (prefers-color-scheme:dark){:root{--bg:#101316;--ink:#e6e9ec;--soft:#97a1aa;--rule:#2a3036;--link:#6cc3d8;--tbc:#4a3f12}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--link);text-underline-offset:.18em}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:2px}
+.wrap{display:grid;grid-template-columns:15rem minmax(0,40rem);gap:4rem;max-width:62rem;margin:0 auto;padding:4rem 1.5rem 5rem}
+aside{position:sticky;top:4rem;align-self:start}
+h1{font:600 2rem/1.15 ui-serif,Georgia,"Times New Roman",serif;margin:0 0 .5rem}
+.role{color:var(--soft);margin:0 0 1.5rem;font-size:.95rem}
+nav a{display:block;padding:.2rem 0;color:var(--ink);text-decoration:none}
+nav a:hover{color:var(--link);text-decoration:underline}
+.contact{margin:1.5rem 0 0;font-size:.9rem;color:var(--soft)}
+.contact a,.phone{display:block;padding:.1rem 0}
+h2{font:600 1.35rem/1.2 ui-serif,Georgia,serif;margin:0 0 .8rem}
+h3{font:600 1.05rem/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0}
+h4{font:600 .95rem/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:1rem 0 0}
+section{padding-bottom:2.5rem;margin-bottom:2.5rem;border-bottom:1px solid var(--rule)}
+section:last-of-type{border:0}
+p{margin:.5rem 0}
+.intro{font-size:1.15rem}
+ul{list-style:none;margin:.6rem 0;padding:0}
+li{margin:.6rem 0}
+.meta{color:var(--soft);font-size:.9rem}
+.yr{color:var(--soft);font-variant-numeric:tabular-nums}
+/* Phone number: hidden in the publicly hosted version. Delete the next line to show it (screen and print) in copies sent to employers. */
+.phone{display:none}
+.tbc{background:var(--tbc);padding:0 .25em;border-radius:2px}
+
+/* Dated entries: date column, then content (same pattern as the projects list) */
+.job{display:grid;grid-template-columns:6.6rem 1fr;gap:.5rem 1rem;margin:0 0 1.6rem}
+.job>.yr{font-size:.9rem;padding-top:.15rem}
+.job ul{margin:.4rem 0 0}
+.job li{margin:.35rem 0;padding-left:1rem;position:relative}
+.job li::before{content:"–";position:absolute;left:0;color:var(--soft)}
+.job .sub{grid-column:2}
+.job .sub+.sub{margin-top:0}
+.plain li{padding-left:0}
+.plain li::before{content:none}
+.split li{display:grid;grid-template-columns:6.6rem 1fr;gap:.5rem 1rem;padding-left:0}
+.split li::before{content:none}
+
+@media (max-width:780px){
+ .wrap{display:block;padding:2rem 1.25rem 4rem}
+ aside{position:static;margin-bottom:2rem}
+ nav{display:flex;gap:1.1rem;flex-wrap:wrap}
+ .job,.split li{grid-template-columns:1fr;gap:.1rem}
+ .job .sub{grid-column:1}
+}
+
+/* Print / PDF: single column, A4, light colours, no navigation */
+@page{size:A4;margin:13mm 15mm}
+@media print{
+ :root{--bg:#fff;--ink:#14181c;--soft:#4a525a;--rule:#c9ced3;--link:#0b5568;--tbc:#fff3c4}
+ html{font-size:9.6pt}
+ body{background:#fff;line-height:1.38}
+ .wrap{display:block;max-width:none;padding:0}
+ aside{position:static;margin:0 0 .8rem;padding-bottom:.6rem;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:1fr auto;gap:0 2rem;align-items:end}
+ aside h1{grid-column:1;font-size:1.7rem;margin:0}
+ aside .role{grid-column:1;margin:.15rem 0 0}
+ aside nav{display:none}
+ aside .contact{grid-column:2;grid-row:1 / span 2;margin:0;text-align:right;font-size:.85rem}
+ a{color:inherit;text-decoration:none}
+ section{padding-bottom:.7rem;margin-bottom:.7rem}
+ h2{font-size:1.1rem;margin-bottom:.4rem}
+ h3{font-size:.98rem}
+ h4{margin-top:.5rem;font-size:.9rem}
+ .intro{font-size:1rem}
+ p{margin:.25rem 0}
+ li{margin:.2rem 0}
+ .job{grid-template-columns:5.2rem 1fr;gap:.2rem .8rem;margin-bottom:.75rem;break-inside:avoid}
+ .job li{margin:.15rem 0}
+ .split li{grid-template-columns:5.2rem 1fr;gap:.2rem .8rem}
+ #education,#writing,#projects{break-inside:avoid}
+ .screen-only{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<aside>
+<h1>James Irwin</h1>
+<p class="role">Technology leadership<br>PhD Computer Science, LLB</p>
+<nav aria-label="Sections">
+<a href="#profile">Profile</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#writing">Writing</a><a href="#projects">Projects</a>
+</nav>
+<p class="contact">
+Bristol, UK<br>
+<a href="mailto:irwinj@gmail.com">irwinj@gmail.com</a>
+<span class="phone">+44 7772 873111 (add one if you're not a bot)</span>
+<a href="https://james-irwin.github.io/">james-irwin.github.io</a>
+<a href="https://www.linkedin.com/in/james--irwin/">linkedin.com/in/james--irwin</a>
+<a href="https://github.com/james-irwin/">github.com/james-irwin</a>
+</p>
+</aside>
+
+<main>
+<section id="profile">
+<h2>Profile</h2>
+<p class="intro">I find the problem nobody has properly defined, and build the teams and capabilities to solve it.</p>
+<p>Director-level experience across AI hardware, software and public-sector digital services, mostly starting functions from an empty or overspent position: recruiting, setting structure and putting evidence in front of decision-makers. Earlier career as an engineer in semiconductors, from silicon bring-up to GPU kernel drivers.</p>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+
+<div class="job">
+<div class="yr">2018 – present</div>
+<div>
+<h3>Graphcore, Bristol</h3>
+<p class="meta">AI accelerator company; acquired by SoftBank Group in 2024</p>
+
+<h4>Director, System Quality Assurance <span class="yr">· Aug 2024 – present</span></h4>
+<p class="meta">Formerly Platform Quality Assurance</p>
+<ul>
+<li>Built an independent quality function from a blank page to about fourteen engineers, with a clear separation of concerns: product management decides what the system should be, development builds the parts, and System QA audits the behaviour of the integrated whole.</li>
+<li>Tests deliberately beyond the happy path, in atypical scenarios, so that findings change product and development decisions.</li>
+<li>Created the Systems Integration Engineering team to deliver the production Linux OS image: traceable provenance, repeatable builds, signal-rich QA suites, and measurement of reliability, security patching, performance and standards compliance, not speed alone.</li>
+</ul>
+
+<h4>Director, AI Engineering <span class="yr">· Aug 2022 – Aug 2024</span></h4>
+<ul>
+<li>Formed one engineering team from several after the company’s large redundancy
+round at the end of 2022 and held it steady through continuing attrition across
+the organisation.</li>
+<li>Delivered the public cloud showcase: IPUs as a service through Jupyter notebooks, with partners including Paperspace and G-Core, and the demonstrations, blogs and videos that let customers try current models.</li>
+<li>Led staff and managers through significant organisational change, keeping critical projects on course.</li>
+</ul>
+
+<h4>Director, Product Support Engineering <span class="yr">· 2018 – Aug 2022</span></h4>
+<ul>
+<li>Grew the function from two graduates to about thirty in four years, over a dozen of them in the first. Early-careers engineers were anchored by a few senior hires, selected on software engineering ability and service aptitude.</li>
+<li>Took on the European customer engineering applications team (about ten people) in a restructuring.</li>
+<li>Managed procurement, including purchase orders and multi-year contracts of up to $500k, and negotiated service contracts with a company fifty times Graphcore’s size.</li>
+<li>Team acted as expert users of the IPU, debugging and optimising leading machine-learning research code, and fixing toolchain, library and documentation gaps in the product. Supported the Azure launch and Dell as channel partner.</li>
+</ul>
+</div>
+</div>
+
+<div class="job">
+<div class="yr">2016 – 2018</div>
+<div>
+<h3>Software Development &amp; Support Service Manager</h3>
+<p class="meta">Bristol City Council</p>
+<ul>
+<li>Managed a £2.5m budget and a team of thirty, inheriting an overspend, expiring contracts and over 25% vacancies, all filled in year one.</li>
+<li>Saved hundreds of thousands of pounds in year one by cutting unused or underused products and optimising cloud use. Replaced third-party support contracts with staff, which also removed conflicts of interest.</li>
+<li>Ran the Council’s first Digital Outcomes and Specialists procurement, at a fixed price per story point.</li>
+</ul>
+</div>
+</div>
+
+<div class="job">
+<div class="yr">2014 – 2016</div>
+<div>
+<h3>Graphics Software Engineer, Android kernel</h3>
+<p class="meta">Intel Corporation</p>
+<ul>
+<li>Kernel and user-space development for current and next-two-generation GPUs. Specialised in gralloc for Android on Intel integrated graphics, including cache-policy and buffer-allocation libraries.</li>
+<li>Later split time with project planning for next-generation SoCs.</li>
+</ul>
+</div>
+</div>
+
+<div class="job">
+<div class="yr">2009 – 2014</div>
+<div>
+<h3>Enterprise Architect, then Senior Technical Architect</h3>
+<p class="meta">Department for Transport (VOSA, later DVSA)</p>
+<ul>
+<li>Co-wrote the agency’s IT strategy, then spent five years delivering it, focused on the applications landscape.</li>
+<li>Led a team of about a dozen rebuilding the key front-line enforcement application.
+</li>
+<li>Designed a transactional system as a search-based application, evaluating
+Elasticsearch, Solr, and Sphinx on production data. Built fast, generic unloaders
+and loaders for Oracle and SQL Server databases into MySQL, avoiding the cost and delay of
+off-the-shelf products.
+</li>
+<li>Pushed for access to data rather than possession of it, including the certified
+open release of the MOT dataset.</li>
+</ul>
+</div>
+</div>
+
+<div class="job">
+<div class="yr">2008 – 2009</div>
+<div>
+<h3>Senior Software Engineer</h3>
+<p class="meta">Quadrics</p>
+<ul>
+<li>Network card silicon bring-up: rewrote the receive path up to the point data
+lands in host memory, and debugged the DMA processor code. Embedded C, close to assembler.</li>
+</ul>
+</div>
+</div>
+
+<div class="job">
+<div class="yr">2004 – 2008</div>
+<div>
+<h3>Engineering Manager, Solutions &amp; Applications <span class="yr">· 2007 – 2008</span></h3>
+<p class="meta">ClearSpeed · previously Software Engineer, Applications, 2004 – 2007</p>
+<ul>
+<li>Tuned LINPACK and maths libraries from simulated silicon to Top 10 supercomputers, including 1 TFLOPS sustained from 14U of servers plus accelerators.</li>
+<li>Built tooling to connect Excel, Mathematica, and MATLAB to accelerators without changing the applications.</li>
+</ul>
+</div>
+</div>
+
+<div class="job">
+<div class="yr">1992 – 2004</div>
+<div>
+<h3>Earlier career</h3>
+<ul class="plain">
+<li><strong>Zarlink</strong>, Senior Software Engineer, 2001 – 2004: virtualised the memory interface for set-top-box graphics.</li>
+<li><strong>University of Bristol</strong>, Research Associate, 1998 – 2001, with adjacent
+titles including Visiting Fellow and Research Collaborator up to 2003.</li>
+<li><strong>De La Rue</strong>, Senior Software Engineer, 1997 – 1998: Oracle-based immigration system.</li>
+<li><strong>SRF PACT</strong>, Research Assistant, 1996 – 1997: Java VM port to a simulated processor.</li>
+<li><strong>STMicroelectronics</strong>, industrial placements, 1992 – 1995.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="education">
+<h2>Education and qualifications</h2>
+<ul class="split">
+<li><span class="yr">2020 – 2026</span><span><strong>LLB, First</strong>, The Open University. Part-time, alongside full-time work.</span></li>
+<li><span class="yr">1998 – 2003</span><span><strong>PhD Computer Science</strong>, University of Bristol. Thesis: <em>Systems with predictable caching</em>.</span></li>
+<li><span class="yr">1993 – 1996</span><span><strong>BSc Computer Science, First</strong>, Swansea University.</span></li>
+<li><span class="yr">2022</span><span>PRINCE2 Practitioner</span></li>
+<li><span class="yr">2018</span><span>Certified ScrumMaster</span></li>
+</ul>
+</section>
+
+<section id="writing">
+<h2>Writing and publications</h2>
+<ul class="split">
+<li><span class="yr">2026</span><span><a href="https://james-irwin.github.io/writing/unexpected_consequences.pdf"><em>Unexpected consequences of the Employment Tribunal</em></a>. Restriction of Proceedings Orders under s.33 Employment Tribunals Act 1996.</span></li>
+<li><span class="yr">2007</span><span><em>The best of both worlds: delivering aggregated performance for high-performance math libraries in accelerated systems</em>. International Supercomputing Conference, Dresden.</span></li>
+<li><span class="yr">2003</span><span><em>Probabilistic Instruction Execution: The MAYBE Predicate</em>. University of Bristol technical report CSTR-03-005.</span></li>
+</ul>
+</section>
+
+<section id="projects">
+<h2>Projects and volunteering</h2>
+<p><a href="https://james-irwin.github.io/projects.html#tribunal-search">Tribunal search</a> (2026): search-as-you-type over about 160,000 Employment Tribunal and EAT decisions. Public-data projects since 2015, including NHS prescribing trends (30 million rows) and a UK drive-time heatmap; <a href="https://james-irwin.github.io/projects.html">full write-ups on the site</a>.</p>
+<p>Code Club assistant and STEM Ambassador (Codingbug), since 2013.</p>
+</section>
+</main>
+</div>
+</body>
+</html>
