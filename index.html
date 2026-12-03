@@ -30,6 +30,13 @@ li{margin:.6rem 0}
 .proj li{display:grid;grid-template-columns:3.2rem 1fr;gap:.5rem}
 .yr{color:var(--soft);font-variant-numeric:tabular-nums}
 .proj .noyr{grid-column:2}
+.notes{margin:1rem 0 0}
+.notes details{border-top:1px solid var(--rule);padding:.7rem 0}
+.notes details:last-child{border-bottom:1px solid var(--rule)}
+.notes summary{cursor:pointer;font-weight:600}
+.notes summary:hover{color:var(--link)}
+.notes summary:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:2px}
+.notes details[open] summary{margin-bottom:.3rem}
 @media (max-width:780px){
  .wrap{display:block;padding:2rem 1.25rem 4rem}
  aside{position:static;margin-bottom:2rem}
@@ -43,7 +50,7 @@ li{margin:.6rem 0}
 <h1>James Irwin</h1>
 <p class="role">Technology leadership<br>PhD Computer Science, LLB</p>
 <nav aria-label="Sections">
-<a href="#writing">Writing</a><a href="#cv">CV and letters</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+<a href="#writing">Writing</a><a href="#cv">CV and notes</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
 </nav>
 </aside>
 
@@ -62,15 +69,39 @@ It grew out of the <a href="projects.html#tribunal-search">Tribunal search</a> t
 </section>
 
 <section id="cv">
-<h2>CV and letters</h2>
+<h2>CV and notes for readers</h2>
 <p><a href="writing/cv.html">CV</a> <span class="meta">short resume.</span></p>
-<p>A short letter for each kind of reader. Start with the one closest to your own role.</p>
-<ul>
-<li><a href="letters/engineering-quality.pdf">Engineering and quality leadership</a></li>
-<li><a href="letters/public-sector.pdf">Public sector and service management</a></li>
-<li><a href="letters/semiconductor-ai.pdf">Semiconductor and AI hardware</a></li>
-<li><a href="letters/legal-regulatory.pdf">Legal and regulatory</a></li>
-</ul>
+<p>A short note for each kind of reader. Start with the one closest to your own role.</p>
+<div class="notes">
+<details>
+<summary>Regulation and AI governance</summary>
+<p>I’ve worked on several sides of this. At VOSA/DVSA I read the MOT service
+contract closely enough to find a basis, within its own terms, for being served
+the raw database. That let my team build services for internal users, saved
+about £100k a year, and led to the published anonymised MOT dataset. At Bristol
+City Council I ran a £2.5m service and its first Digital Outcomes and
+Specialists procurement. At Graphcore I built an independent quality function
+whose job is to report what a system actually does, whoever that inconveniences.
+That habit of reading contracts as working documents is why I later took a
+part-time law degree (LLB, First), so that I could read statute and contract as
+primary text and justify decisions to people who weren’t in the room.</p>
+<p>I’m interested in roles where a regulator, department, agency or governance
+function has to assure AI it bought or built: translating between engineers,
+lawyers and delivery teams, and being straight about what the evidence supports.</p>
+</details>
+<details>
+<summary>Engineering and quality leadership</summary>
+<p class="meta">Note to follow.</p>
+</details>
+<details>
+<summary>Public sector and service management</summary>
+<p class="meta">Note to follow.</p>
+</details>
+<details>
+<summary>Semiconductor and AI hardware</summary>
+<p class="meta">Note to follow.</p>
+</details>
+</div>
 </section>
 
 <section id="projects">
